@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useEffect } from "react";
 import {
   X,
   FileDown,
@@ -8,12 +8,9 @@ import {
   ExternalLink,
   ShieldCheck,
   Award,
-  Sparkles,
-  GitBranch,
   Terminal,
-  Check,
 } from "lucide-react";
-import { PROFILE, FEATURED_PROJECTS, SKILL_MATRIX, PORTFOLIO_CONFIG } from "@/data/portfolio";
+import { PROFILE, FEATURED_PROJECTS, PORTFOLIO_CONFIG } from "@/data/portfolio";
 import { GitHubIcon, LinkedInIcon } from "@/components/icons";
 
 interface ResumeModalProps {
@@ -22,7 +19,6 @@ interface ResumeModalProps {
 }
 
 export function ResumeModal({ open, onClose }: ResumeModalProps) {
-  const [activeTab, setActiveTab] = useState<"preview" | "ats">("preview");
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {

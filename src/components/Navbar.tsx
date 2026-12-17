@@ -12,7 +12,7 @@ import {
   X,
   Radio,
 } from "lucide-react";
-import { PORTFOLIO_CONFIG, PROFILE } from "@/data/portfolio";
+import { PROFILE } from "@/data/portfolio";
 import { CommandPalette } from "./CommandPalette";
 import { ResumeModal } from "./ResumeModal";
 
